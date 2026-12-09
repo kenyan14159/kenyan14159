@@ -18,14 +18,14 @@ Here are some ideas to get you started:
 <!-- FITNESS_STATS:START -->
 ### Running Stats
 
-> Updated 2026-12-08T22:00:32.550Z · Auto-generated from Strava
+> Updated 2026-12-09T22:00:32.398Z · Auto-generated from Strava
 
 | Metric | Value |
 | --- | ---: |
-| Year 2026 | 3,512.9 / 3,600 km (97.6%) |
-| Month (Dec) | 121.3 / 300 km (40.4%) |
-| Streak | 2 days |
-| Last run | 12.2 km @ 3:59 on 2026-12-09 |
+| Year 2026 | 3,525.1 / 3,600 km (97.9%) |
+| Month (Dec) | 133.5 / 300 km (44.5%) |
+| Streak | 3 days |
+| Last run | 12.2 km @ 4:22 on 2026-12-10 |
 
 [0345runner.dev](https://0345runner.dev)
 <!-- FITNESS_STATS:END -->
